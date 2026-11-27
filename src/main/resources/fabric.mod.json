@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "skinswitcher",
+  "version": "${version}",
+  "name": "Skin Switcher",
+  "description": "Change your Minecraft skin from the pause menu. Drop .png skins into the skins folder in your game directory.",
+  "authors": ["Floyd79"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.divinitysreach.skinswitcher.SkinSwitcherClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "fabric-api": "*"
+  }
+}
